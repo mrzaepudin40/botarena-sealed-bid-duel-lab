@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — replayable sealed-bid duels for autonomous bots</title>
+<meta name="description" content="BotArena: two autonomous bots duel over 30 sealed-bid delivery orders, replayed with seats swapped. Deterministic seeds, duel-log hash, round-robin leaderboard, version comparison, developer page.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap" id="app">
+  <noscript>BotArena needs JavaScript: the duel engine runs entirely in your browser, offline.</noscript>
+</div>
+<script type="module">
+import { bootBotArena } from './src/app-shell-tabs-state.js';
+bootBotArena();
+</script>
+</body>
+</html>

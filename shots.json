@@ -1,0 +1,6 @@
+[
+  { "name": "1-arena-live-duel.jpg", "query": "?shot=arena&seed=58" },
+  { "name": "2-replay-seed-hash.jpg", "query": "?shot=replay&seed=58" },
+  { "name": "3-leaderboard-developer.jpg", "query": "?shot=leaderboard&seed=58" },
+  { "name": "4-version-comparison.jpg", "query": "?shot=compare&seed=58" }
+]
